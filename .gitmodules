@@ -1,0 +1,3 @@
+[submodule "Runtime/CMCore"]
+	path = Runtime/CMCore
+	url = git@github.com:CTY-Z/CMCore.git
